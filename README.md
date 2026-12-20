@@ -296,18 +296,21 @@ Banking-Customer-Portfolio-Analysis/
 │
 └── .gitignore
 
+### Repository Structure
 
-### Repository Contents
-
-- **Banking_Customer_Portfolio_clean.csv:** Cleaned synthetic banking customer dataset.
-- **Banking_project_queries.sql:** SQL queries used for database analysis.
-- **Python Notebook.ipynb:** Exploratory data analysis and preliminary prospect screening.
-- **Power BI Dashboard.pbix:** Three interactive banking portfolio dashboards.
-- **README.md:** Project overview, methodology, findings, and recommendations.
-- **.gitignore:** Specifies files that should not be tracked by Git.
+- **Dataset/**
+  - `Banking_Customer_Portfolio_clean.csv` – Cleaned synthetic banking customer dataset.
+- **SQL/**
+  - `Banking_project_queries.sql` – SQL queries used for database analysis.
+- **Python/**
+  - `Python Notebook.ipynb` – Exploratory data analysis and preliminary prospect screening.
+- **PowerBI/**
+  - `Power BI Dashboard.pbix` – Three interactive banking portfolio dashboards.
+- **README.md** – Project overview, methodology, findings, and recommendations.
+- **.gitignore** – Specifies files that should not be tracked by Git.
 
 ---
 
 *This project is developed for learning, analytical demonstration, and portfolio purposes using synthetic data. It does not represent the operations or customer information of any actual bank.*
-```
+
 

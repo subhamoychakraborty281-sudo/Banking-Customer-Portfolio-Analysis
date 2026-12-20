@@ -274,29 +274,9 @@ The project also demonstrates the importance of combining data-driven insights w
 
 Overall, this project strengthened practical skills in data cleaning, SQL querying, exploratory data analysis, data visualization, and business insight generation.
 
+
+
 ## 12. Repository Structure
-
-```text
-Banking-Customer-Portfolio-Analysis/
-│
-├── Dataset/
-│   ├── Banking_Customer_Portfolio.csv
-│   └── Banking_Customer_Portfolio_clean.csv
-│
-├── SQL/
-│   └── Banking_Portfolio_Analysis.sql
-│
-├── Python/
-│   └── Banking_Customer_Portfolio_Analysis.ipynb
-│
-├── PowerBI/
-│   └── Banking_Customer_Portfolio_Analysis.pbix
-│
-├── README.md
-│
-└── .gitignore
-
-### Repository Structure
 
 - **Dataset/**
   - `Banking_Customer_Portfolio_clean.csv` – Cleaned synthetic banking customer dataset.
